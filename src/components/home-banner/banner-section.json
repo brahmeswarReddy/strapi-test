@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_home_banner_banner_sections",
+  "info": {
+    "displayName": "BannerSection",
+    "icon": "bold"
+  },
+  "options": {},
+  "attributes": {
+    "BannerTitle": {
+      "type": "string"
+    },
+    "BannerDescription": {
+      "type": "text"
+    },
+    "BannerImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "BannerVideo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "link": {
+      "type": "component",
+      "component": "link.link",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

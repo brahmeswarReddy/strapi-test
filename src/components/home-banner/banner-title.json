@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_home_banner_banner_titles",
+  "info": {
+    "displayName": "BannerTitle",
+    "icon": "bold"
+  },
+  "options": {},
+  "attributes": {
+    "ourinsightsection": {
+      "type": "component",
+      "component": "ourinsightsection.ourinsightsection",
+      "repeatable": false
+    },
+    "whycapitalmindsection": {
+      "type": "component",
+      "component": "whycapitalmind-section.why-capitalmind-section",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

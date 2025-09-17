@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "movies",
+  "info": {
+    "singularName": "movie",
+    "pluralName": "movies",
+    "displayName": "Movie"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "BannerTitle": {
+      "type": "string"
+    },
+    "BannerDescription": {
+      "type": "string"
+    },
+    "bannerimage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Aboutsection": {
+      "type": "dynamiczone",
+      "components": [
+        "shared.abou-ust-section"
+      ]
+    }
+  }
+}

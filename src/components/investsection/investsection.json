@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_investsection_investsections",
+  "info": {
+    "displayName": "investsection",
+    "icon": "information"
+  },
+  "options": {},
+  "attributes": {
+    "investtilte": {
+      "type": "string"
+    },
+    "investdescription": {
+      "type": "text"
+    },
+    "investcards": {
+      "type": "component",
+      "component": "investcards.investcards",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

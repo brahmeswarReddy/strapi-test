@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_ourinsightcards_ourinsightcards",
+  "info": {
+    "displayName": "ourinsightcards"
+  },
+  "options": {},
+  "attributes": {
+    "insightcardtitle": {
+      "type": "text"
+    },
+    "tagtype": {
+      "type": "string"
+    },
+    "tagimage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "cardimage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "carddate": {
+      "type": "date"
+    },
+    "link": {
+      "type": "component",
+      "component": "link.link",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

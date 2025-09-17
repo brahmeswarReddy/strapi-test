@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_ourinsightsection_ourinsightsections",
+  "info": {
+    "displayName": "ourinsightsection",
+    "icon": "briefcase"
+  },
+  "options": {},
+  "attributes": {
+    "ourtitle": {
+      "type": "string"
+    },
+    "sectioncta": {
+      "type": "component",
+      "component": "link.link",
+      "repeatable": false
+    },
+    "ourinsightcards": {
+      "type": "component",
+      "component": "ourinsightcards.ourinsightcards",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

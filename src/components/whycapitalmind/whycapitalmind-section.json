@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_whycapitalmind_whycapitalmind_sections",
+  "info": {
+    "displayName": "whycapitalmindCards"
+  },
+  "options": {},
+  "attributes": {
+    "CardText": {
+      "type": "string"
+    },
+    "CardDescription": {
+      "type": "string"
+    },
+    "CardImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

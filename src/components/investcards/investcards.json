@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_investcards_investcards",
+  "info": {
+    "displayName": "investcards"
+  },
+  "options": {},
+  "attributes": {
+    "cardtitle": {
+      "type": "text"
+    },
+    "carddescription": {
+      "type": "text"
+    },
+    "cardimage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "cardlink": {
+      "type": "component",
+      "component": "link.link",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

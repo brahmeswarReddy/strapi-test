@@ -17,7 +17,8 @@
   },
   "dependencies": {
     "@strapi/plugin-cloud": "5.23.4",
-    "@strapi/plugin-users-permissions": "5.23.4",
+    "@strapi/plugin-documentation": "^5.23.4",
+    "@strapi/plugin-users-permissions": "^5.23.4",
     "@strapi/strapi": "5.23.4",
     "better-sqlite3": "11.3.0",
     "fs-extra": "^10.0.0",
@@ -25,6 +26,7 @@
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.0.0",
+    "strapi-v5-plugin-populate-deep": "^4.0.5",
     "styled-components": "^6.0.0"
   },
   "devDependencies": {

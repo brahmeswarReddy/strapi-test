@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_shared_abou_ust_sections",
+  "info": {
+    "displayName": "Abou ust section",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "AboutUsTitle": {
+      "type": "string"
+    },
+    "AboutusDescription": {
+      "type": "string"
+    },
+    "AboutImage": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

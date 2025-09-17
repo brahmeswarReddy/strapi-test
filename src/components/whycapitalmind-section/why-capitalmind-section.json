@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_whycapitalmind_section_why_capitalmind_sections",
+  "info": {
+    "displayName": "why-capitalmindSection"
+  },
+  "options": {},
+  "attributes": {
+    "WhyCapitalmindTitle": {
+      "type": "string"
+    },
+    "WhyCapitalmindCard": {
+      "type": "component",
+      "component": "whycapitalmind.whycapitalmind-section",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
